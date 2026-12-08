@@ -21,13 +21,13 @@ on:
   workflow_dispatch:
     inputs:
       llama_version:
-        description: 'llama.cpp build tag to build (e.g. b11960 = v0.8.0)'
+        description: 'llama.cpp build tag to build (e.g. b12774 = v1.1.0)'
         required: true
-        default: 'b11960'
+        default: 'b12774'
       llama_commit:
-        description: 'Full commit SHA that tag must point at (b11960 = 8642541b255bfb5dc39cd351a178be09013a55d6)'
+        description: 'Full commit SHA that tag must point at (b12774 = 171527522610996f5f0acf12334e185156ca8f44)'
         required: true
-        default: '8642541b255bfb5dc39cd351a178be09013a55d6'
+        default: '171527522610996f5f0acf12334e185156ca8f44'
       overwrite:
         description: 'Replace the assets of an existing release with this tag'
         type: boolean
