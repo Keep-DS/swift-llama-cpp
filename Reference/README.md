@@ -4,7 +4,7 @@ This folder holds a **local checkout of [llama.cpp](https://github.com/ggml-org/
 
 ## Pin
 
-Keep the checkout aligned with `llamaVersion` in `Package.swift`: currently `b11960`, the build tag of llama.cpp v0.8.0 (commit `8642541b255bfb5dc39cd351a178be09013a55d6`).
+Keep the checkout aligned with `llamaVersion` in `Package.swift`: currently `b12774`, the build tag of llama.cpp v1.1.0 (commit `171527522610996f5f0acf12334e185156ca8f44`).
 
 ## (Re)fetch
 
